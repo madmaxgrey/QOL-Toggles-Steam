@@ -28,6 +28,10 @@
     -   `Show` *(Default)*  
     -   `Hide`
 
+-   **Hide Store / Community / Profile Tabs**  
+    Hide any of the Store, Community or Profile tabs from the top navigation bar. Each tab has its own toggle.  
+    **Options:** `yes` / `no` *(Default: no)*
+
 ---
 
 ### 👥 Community
