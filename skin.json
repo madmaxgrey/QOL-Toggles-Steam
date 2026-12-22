@@ -129,6 +129,51 @@
                     }
                 }
             }
+        },
+        "Navigation - Store tab": {
+            "description": "Hide the Store tab",
+            "default": "no",
+            "tab": "General",
+            "section": "Navigation",
+            "values": {
+                "no": {},
+                "yes": {
+                    "TargetJs": {
+                        "affects": ["^Steam$"],
+                        "src": "config/hideTabs/hideStore.js"
+                    }
+                }
+            }
+        },
+        "Navigation - Community tab": {
+            "description": "Hide the Community tab",
+            "default": "no",
+            "tab": "General",
+            "section": "Navigation",
+            "values": {
+                "no": {},
+                "yes": {
+                    "TargetJs": {
+                        "affects": ["^Steam$"],
+                        "src": "config/hideTabs/hideCommunity.js"
+                    }
+                }
+            }
+        },
+        "Navigation - Profile tab": {
+            "description": "Hide the Profile tab",
+            "default": "no",
+            "tab": "General",
+            "section": "Navigation",
+            "values": {
+                "no": {},
+                "yes": {
+                    "TargetJs": {
+                        "affects": ["^Steam$"],
+                        "src": "config/hideTabs/hideProfile.js"
+                    }
+                }
+            }
         }
     }
 }
